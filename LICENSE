@@ -1,0 +1,98 @@
+Terminal Guandan (终端掼蛋) License
+Copyright (c) 2026 tui-game. All rights reserved.
+
+This repository distributes installer scripts, documentation, and prebuilt
+binaries (via GitHub Releases) for Terminal Guandan (`gd`). Different terms
+apply to the prebuilt software binaries and the installer scripts, as set out
+below.
+
+================================================================================
+1. Prebuilt Software & Assets (Freeware License — All Rights Reserved)
+================================================================================
+
+This section applies to all compiled executables (`gd`, `gd.exe`), release
+archives distributed via GitHub Releases, and visual/media assets in `assets/`
+(collectively, the "Software").
+
+1.1 Grant of License
+Subject to the terms of this License, tui-game grants you a limited,
+non-exclusive, non-transferable, revocable, royalty-free license to download,
+install, and run the Software solely for personal, non-commercial use.
+
+1.2 Restrictions
+Unless expressly authorized in writing by tui-game, you may NOT:
+  (a) Use the Software for any commercial purpose, or sell, rent, lease,
+      sublicense, or charge others for access to the Software;
+  (b) Redistribute, repackage, or re-host the Software binaries on third-party
+      sites or package registries (sharing links to the official repository or
+      GitHub Releases page is permitted);
+  (c) Reverse engineer, decompile, disassemble, or modify the Software
+      binaries, except to the extent expressly permitted by applicable law;
+  (d) Remove, obscure, or alter any copyright, trademark, or proprietary
+      notices contained in the Software.
+
+1.3 Ownership
+All right, title, and interest in and to the Software, including its source
+code and all associated intellectual property rights, remain the exclusive
+property of tui-game. No source code license is granted under this section.
+
+1.4 Online Services
+Any optional public online matchmaking or relay service (such as `tui-game.me`)
+is provided on an "as available" basis and may be modified, restricted, or
+discontinued at any time without prior notice.
+
+1.5 Disclaimer of Warranty & Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+TUI-GAME OR THE COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+2. Installer Scripts (`install.sh`, `install.ps1`) — MIT License
+================================================================================
+
+Copyright (c) 2026 tui-game
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of these installer scripts (`install.sh` and `install.ps1`) to deal in them
+without restriction, including without limitation the rights to use, copy,
+modify, merge, publish, distribute, sublicense, and/or sell copies of the
+installer scripts, and to permit persons to whom they are furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the installer scripts.
+
+THE INSTALLER SCRIPTS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES
+OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE,
+ARISING FROM, OUT OF, OR IN CONNECTION WITH THE INSTALLER SCRIPTS OR THE USE OR
+OTHER DEALINGS IN THE INSTALLER SCRIPTS.
+
+================================================================================
+中文说明（仅供参考，如有歧义以英文条款为准）
+================================================================================
+
+版权所有 (c) 2026 tui-game，保留所有权利。
+
+1. 预编译软件及媒体资源（免费闭源许可）
+   - 适用于 GitHub Releases 发布的预编译可执行文件（`gd` / `gd.exe`）及相关压缩包、
+     以及 `assets/` 目录下的演示图片与媒体资源。
+   - 授权范围：允许个人免费下载、安装并用于非商业目的的个人娱乐与使用。
+   - 使用限制：未经 tui-game 书面许可，不得用于商业用途或售卖/出租/二次授权；不得在
+     第三方平台二次打包分发或镜像托管软件本体（允许分享官方仓库及 Releases 链接）；
+     除适用法律明确允许的范围外，不得对预编译程序进行反编译、反汇编、逆向工程或修改；
+     不得移除或篡改任何版权与品牌标识。
+   - 联机服务：官方公网联机服务（如 `tui-game.me`）按现状尽力提供，可能随时调整或
+     停止服务，恕不另行通知。
+   - 免责声明：本软件按“现状”提供，不提供任何明示或暗示的担保；作者不对因使用本软件
+     产生的任何直接或间接损失承担责任。
+
+2. 安装脚本（`install.sh`、`install.ps1`）
+   - 仓库内的安装脚本采用 MIT License 开源许可，允许在保留版权与许可声明的前提下自由
+     使用、修改与分发。

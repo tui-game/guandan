@@ -145,3 +145,12 @@ gd --auto --speed 0.4
 - **Windows 终端显示错位或无颜色？** 请使用 **Windows Terminal**（Win11 自带），推荐窗口尺寸不小于 100×28（27 张手牌完整展开更舒爽）。
 - **macOS 提示“无法验证开发者”？** 使用上方一键安装脚本会自动处理；手动解压请执行 `xattr -d com.apple.quarantine ./gd`。
 - **如何卸载？** macOS/Linux 删除 `~/.local/bin/gd`，Windows 删除 `%LOCALAPPDATA%\gd` 目录即可。
+
+---
+
+## 许可证
+
+- **预编译软件与演示资源**：免费闭源许可（Copyright © 2026 tui-game），允许个人免费非商业使用，禁止商用、二次分发或逆向反编译。
+- **安装脚本（`install.sh` / `install.ps1`）**：遵循 MIT License。
+
+完整条款请参阅 [LICENSE](LICENSE)。
